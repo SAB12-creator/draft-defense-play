@@ -1,4 +1,4 @@
-# Invasion Defense — play in your browser
+# Draft Defense — play in your browser
 
 **▶ Play now: https://sab12-creator.github.io/invasion-defense-play/**
 
