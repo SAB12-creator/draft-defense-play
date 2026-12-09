@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796787099|2053615';
+const CACHE_VERSION = '1796787169|1956534';
 /** @type {string} */
 const CACHE_PREFIX = 'Draft Defense-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
