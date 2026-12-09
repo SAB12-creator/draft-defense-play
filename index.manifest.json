@@ -1,1 +1,64 @@
-{"background_color":"#14171c","display":"standalone","icons":[{"sizes":"144x144","src":"index.144x144.png","type":"image/png"},{"sizes":"180x180","src":"index.180x180.png","type":"image/png"},{"sizes":"512x512","src":"index.512x512.png","type":"image/png"}],"name":"Draft Defense","orientation":"any","start_url":"./index.html"}
+{
+    "background_color":  "#14171c",
+    "display":  "standalone",
+    "icons":  [
+                  {
+                      "sizes":  "144x144",
+                      "src":  "index.144x144.png",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  },
+                  {
+                      "sizes":  "180x180",
+                      "src":  "index.180x180.png",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  },
+                  {
+                      "sizes":  "512x512",
+                      "src":  "index.512x512.png",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  }
+              ],
+    "orientation":  "any",
+    "id":  "/draft-defense-play/",
+    "short_name":  "Draft Defense",
+    "name":  "Draft Defense",
+    "description":  "Zombie tower defense: hold the road, draft a new tower every few waves, pick upgrade paths and beat bosses. Play solo, co-op or versus.",
+    "scope":  "./",
+    "start_url":  "./index.html",
+    "lang":  "en",
+    "dir":  "ltr",
+    "categories":  [
+                       "games",
+                       "entertainment"
+                   ],
+    "theme_color":  "#14171c",
+    "screenshots":  [
+                        {
+                            "src":  "store/screenshot-1.png",
+                            "sizes":  "1920x1012",
+                            "type":  "image/png",
+                            "form_factor":  "wide"
+                        },
+                        {
+                            "src":  "store/screenshot-2.png",
+                            "sizes":  "1920x1012",
+                            "type":  "image/png",
+                            "form_factor":  "wide"
+                        },
+                        {
+                            "src":  "store/screenshot-3.png",
+                            "sizes":  "1920x1012",
+                            "type":  "image/png",
+                            "form_factor":  "wide"
+                        },
+                        {
+                            "src":  "store/screenshot-4.png",
+                            "sizes":  "1920x1012",
+                            "type":  "image/png",
+                            "form_factor":  "wide"
+                        }
+                    ]
+}
